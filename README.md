@@ -124,88 +124,307 @@ The platform includes:
 
 # 📂 Project Structure
 
+# 📂 NextGenAI2.0 Project Structure
+
 ```text
-NextGenAI/
-│
-├── client/                         # React Frontend
-│   │
-│   ├── public/
-│   │
-│   ├── src/
-│   │   │
-│   │   ├── assets/                 # Images, icons, static files
-│   │   │
-│   │   ├── components/             # Reusable UI Components
-│   │   │   │
-│   │   │   ├── cards/
-│   │   │   ├── common/
-│   │   │   ├── footer/
-│   │   │   ├── forms/
-│   │   │   ├── layout/
-│   │   │   ├── loaders/
-│   │   │   ├── navigation/
-│   │   │   ├── sections/
-│   │   │   └── ui/
-│   │   │
-│   │   ├── config/                 # Frontend configuration
-│   │   ├── constants/              # Static constants
-│   │   ├── context/                # React Context API
-│   │   ├── data/                   # Static data files
-│   │   ├── hooks/                  # Custom React Hooks
-│   │   ├── layouts/                # Page layouts
-│   │   ├── pages/                  # Application pages
-│   │   ├── routes/                 # React routes
-│   │   ├── seo/                    # SEO configuration
-│   │   ├── services/               # API service functions
-│   │   ├── store/                  # Zustand state management
-│   │   ├── styles/                 # Global styles
-│   │   └── utils/                  # Helper functions
-│   │
-│   ├── App.jsx
-│   ├── App.css
-│   ├── main.jsx
-│   ├── index.css
-│   ├── index.html
-│   ├── package.json
-│   └── package-lock.json
-│
-│
-├── server/                         # Node.js Backend
-│   │
-│   ├── src/
-│   │   │
-│   │   ├── config/                 # Database & app configuration
-│   │   │
-│   │   ├── controllers/            # Request handlers
-│   │   │
-│   │   ├── database/               # Database connection & seed
-│   │   │
-│   │   ├── emails/                 # Email templates & services
-│   │   │
-│   │   ├── middlewares/            # Authentication & validation
-│   │   │
-│   │   ├── models/                 # MongoDB schemas
-│   │   │
-│   │   ├── routes/                 # API routes
-│   │   │
-│   │   ├── services/               # Business logic
-│   │   │
-│   │   ├── utils/                  # Helper utilities
-│   │   │
-│   │   └── validators/             # Request validation
-│   │
-│   ├── API.md                     # API Documentation
-│   ├── DATABASE.md                # Database Documentation
-│   ├── PROJECT_PLAN.md             # Development Plan
-│   ├── server.js                   # Backend Entry Point
-│   ├── package.json
-│   ├── package-lock.json
+NextGenAI2.0/
+├── .vscode
+│   └── settings.json
+├── client
+│   ├── components
+│   │   └── sections
+│   │       ├── AboutPreview.jsx
+│   │       ├── ContactCTA.jsx
+│   │       ├── FAQPreview.jsx
+│   │       ├── Hero.jsx
+│   │       ├── LatestBlogs.jsx
+│   │       ├── Newsletter.jsx
+│   │       ├── ServicesPreview.jsx
+│   │       ├── Statistics.jsx
+│   │       ├── Testimonials.jsx
+│   │       ├── TrustedCompanies.jsx
+│   │       ├── WhyChooseUs.jsx
+│   │       └── WorkingProcess.jsx
+│   ├── data
+│   │   ├── blogData.js
+│   │   ├── companyData.js
+│   │   ├── faqData.js
+│   │   ├── heroData.js
+│   │   ├── navData.js
+│   │   ├── processData.js
+│   │   ├── servicesData.js
+│   │   ├── statsData.js
+│   │   └── testimonialsData.js
+│   ├── public
+│   │   ├── favicon.svg
+│   │   └── icons.svg
+│   ├── src
+│   │   ├── assets
+│   │   │   ├── fonts
+│   │   │   ├── hero.png
+│   │   │   ├── icons
+│   │   │   ├── images
+│   │   │   ├── logos
+│   │   │   ├── react.svg
+│   │   │   ├── videos
+│   │   │   └── vite.svg
+│   │   ├── components
+│   │   │   ├── common
+│   │   │   │   ├── AnimatedSection.jsx
+│   │   │   │   ├── Breadcrumb.jsx
+│   │   │   │   ├── EmptyState.jsx
+│   │   │   │   ├── ErrorBoundary.jsx
+│   │   │   │   ├── ErrorMessage.jsx
+│   │   │   │   ├── FaqAccordion.jsx
+│   │   │   │   ├── GlassCard.jsx
+│   │   │   │   ├── GradientButton.jsx
+│   │   │   │   ├── LegalPage.jsx
+│   │   │   │   ├── LoadingSpinner.jsx
+│   │   │   │   ├── PageBanner.jsx
+│   │   │   │   ├── PageHero.jsx
+│   │   │   │   ├── PageWrapper.jsx
+│   │   │   │   ├── Pagination.jsx
+│   │   │   │   ├── ParticleBackground.jsx
+│   │   │   │   ├── ScrollToTop.jsx
+│   │   │   │   ├── SectionHeader.jsx
+│   │   │   │   ├── SectionTitle.jsx
+│   │   │   │   ├── SkeletonLoader.jsx
+│   │   │   │   ├── SocialIcons.jsx
+│   │   │   │   └── ThemeToggle.jsx
+│   │   │   ├── footer
+│   │   │   │   └── Footer.jsx
+│   │   │   ├── loaders
+│   │   │   │   └── Spinner.jsx
+│   │   │   ├── navigation
+│   │   │   │   ├── MobileMenu.jsx
+│   │   │   │   ├── Navbar.jsx
+│   │   │   │   └── NavLinks.jsx
+│   │   │   ├── sections
+│   │   │   │   ├── AboutPreview.jsx
+│   │   │   │   ├── AIShowcaseWidget.jsx
+│   │   │   │   ├── ContactCTA.jsx
+│   │   │   │   ├── FAQPreview.jsx
+│   │   │   │   ├── FeaturedProjects.jsx
+│   │   │   │   ├── Hero.jsx
+│   │   │   │   ├── LatestBlogs.jsx
+│   │   │   │   ├── Newsletter.jsx
+│   │   │   │   ├── SectionIntro.jsx
+│   │   │   │   ├── ServicesPreview.jsx
+│   │   │   │   ├── Statistics.jsx
+│   │   │   │   ├── Testimonials.jsx
+│   │   │   │   ├── TrustedCompanies.jsx
+│   │   │   │   ├── WhyChooseUs.jsx
+│   │   │   │   └── WorkingProcess.jsx
+│   │   │   ├── ui
+│   │   │   │   ├── Button.jsx
+│   │   │   │   ├── Card.jsx
+│   │   │   │   ├── Container.jsx
+│   │   │   │   ├── CursorGlass.jsx
+│   │   │   │   ├── Heading.jsx
+│   │   │   │   ├── Logo.jsx
+│   │   │   │   └── Section.jsx
+│   │   │   ├── cards
+│   │   │   ├── forms
+│   │   │   └── layout
+│   │   ├── config
+│   │   │   ├── routes.js
+│   │   │   ├── site.js
+│   │   │   └── theme.js
+│   │   ├── constants
+│   │   │   ├── apiEndpoints.js
+│   │   │   ├── routes.js
+│   │   │   ├── siteConfig.js
+│   │   │   └── socialLinks.js
+│   │   ├── context
+│   │   │   ├── AuthContext.jsx
+│   │   │   └── ThemeContext.jsx
+│   │   ├── data
+│   │   │   ├── src
+│   │   │   │   └── data
+│   │   │   │       ├── blogData.js
+│   │   │   │       ├── companyData.js
+│   │   │   │       ├── faqData.js
+│   │   │   │       ├── heroData.js
+│   │   │   │       ├── navData.js
+│   │   │   │       ├── processData.js
+│   │   │   │       ├── servicesData.js
+│   │   │   │       ├── statsData.js
+│   │   │   │       └── testimonialsData.js
+│   │   │   ├── heroData.js
+│   │   │   ├── navData.js
+│   │   │   └── siteData.js
+│   │   ├── hooks
+│   │   │   ├── useDebounce.js
+│   │   │   ├── useFetch.js
+│   │   │   ├── useQueryConfig.js
+│   │   │   └── useScrollTop.js
+│   │   ├── layouts
+│   │   │   ├── AdminLayout.jsx
+│   │   │   └── MainLayout.jsx
+│   │   ├── pages
+│   │   │   ├── About
+│   │   │   │   └── About.jsx
+│   │   │   ├── AdminDashboard
+│   │   │   │   └── AdminDashboard.jsx
+│   │   │   ├── Blog
+│   │   │   │   └── Blog.jsx
+│   │   │   ├── BlogDetails
+│   │   │   │   └── BlogDetails.jsx
+│   │   │   ├── Careers
+│   │   │   │   └── Careers.jsx
+│   │   │   ├── Contact
+│   │   │   │   └── Contact.jsx
+│   │   │   ├── CookiePolicy
+│   │   │   │   └── CookiePolicy.jsx
+│   │   │   ├── FAQ
+│   │   │   │   └── FAQ.jsx
+│   │   │   ├── Home
+│   │   │   │   └── Home.jsx
+│   │   │   ├── Login
+│   │   │   │   └── Login.jsx
+│   │   │   ├── NotFound
+│   │   │   │   └── NotFound.jsx
+│   │   │   ├── Portfolio
+│   │   │   │   └── Portfolio.jsx
+│   │   │   ├── Pricing
+│   │   │   │   └── Pricing.jsx
+│   │   │   ├── PrivacyPolicy
+│   │   │   │   └── PrivacyPolicy.jsx
+│   │   │   ├── ServiceDetails
+│   │   │   │   └── ServiceDetails.jsx
+│   │   │   ├── Services
+│   │   │   │   └── Services.jsx
+│   │   │   ├── Team
+│   │   │   │   └── Team.jsx
+│   │   │   └── TermsConditions
+│   │   │       └── TermsConditions.jsx
+│   │   ├── routes
+│   │   │   ├── AdminRoute.jsx
+│   │   │   ├── AppRoutes.jsx
+│   │   │   └── PrivateRoute.jsx
+│   │   ├── seo
+│   │   │   ├── meta.js
+│   │   │   ├── SEO.jsx
+│   │   │   └── StructuredData.jsx
+│   │   ├── services
+│   │   │   ├── api.js
+│   │   │   ├── authService.js
+│   │   │   ├── blogService.js
+│   │   │   ├── contactService.js
+│   │   │   └── serviceService.js
+│   │   ├── store
+│   │   │   ├── authStore.js
+│   │   │   ├── themeStore.js
+│   │   │   └── uiStore.js
+│   │   ├── styles
+│   │   │   ├── animations.css
+│   │   │   ├── globals.css
+│   │   │   └── variables.css
+│   │   ├── utils
+│   │   │   ├── formatDate.js
+│   │   │   ├── helpers.js
+│   │   │   ├── slugify.js
+│   │   │   └── validators.js
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
 │   ├── .env
-│   └── .env.example
-│
-│
-├── docs/                           # Project Documentation
-│
+│   ├── .gitignore
+│   ├── .oxlintrc.json
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── README.md
+│   ├── vite.config.js
+│   ├── vite.err.log
+│   └── vite.out.log
+├── docs
+│   ├── API.md
+│   ├── DATABASE.md
+│   └── PROJECT_PLAN.md
+├── server
+│   ├── src
+│   │   ├── config
+│   │   │   ├── cloudinary.js
+│   │   │   ├── db.js
+│   │   │   ├── jwt.js
+│   │   │   └── mail.js
+│   │   ├── controllers
+│   │   │   ├── authController.js
+│   │   │   ├── blogController.js
+│   │   │   ├── careerController.js
+│   │   │   ├── contactController.js
+│   │   │   ├── faqController.js
+│   │   │   ├── heroController.js
+│   │   │   ├── mediaController.js
+│   │   │   ├── pageContentController.js
+│   │   │   ├── portfolioController.js
+│   │   │   ├── serviceController.js
+│   │   │   ├── teamController.js
+│   │   │   └── testimonialController.js
+│   │   ├── database
+│   │   │   ├── .gitkeep
+│   │   │   └── seed.js
+│   │   ├── emails
+│   │   │   ├── contactConfirmation.html
+│   │   │   └── newsletter.html
+│   │   ├── middlewares
+│   │   │   ├── authMiddleware.js
+│   │   │   ├── errorMiddleware.js
+│   │   │   ├── rateLimiter.js
+│   │   │   ├── upload.js
+│   │   │   └── validateRequest.js
+│   │   ├── models
+│   │   │   ├── Blog.js
+│   │   │   ├── Career.js
+│   │   │   ├── Contact.js
+│   │   │   ├── FAQ.js
+│   │   │   ├── HeroContent.js
+│   │   │   ├── Media.js
+│   │   │   ├── Newsletter.js
+│   │   │   ├── PageContent.js
+│   │   │   ├── Portfolio.js
+│   │   │   ├── Service.js
+│   │   │   ├── Team.js
+│   │   │   ├── Testimonial.js
+│   │   │   └── User.js
+│   │   ├── routes
+│   │   │   ├── authRoutes.js
+│   │   │   ├── blogRoutes.js
+│   │   │   ├── careerRoutes.js
+│   │   │   ├── contactRoutes.js
+│   │   │   ├── faqRoutes.js
+│   │   │   ├── heroRoutes.js
+│   │   │   ├── mediaRoutes.js
+│   │   │   ├── pageContentRoutes.js
+│   │   │   ├── portfolioRoutes.js
+│   │   │   ├── serviceRoutes.js
+│   │   │   ├── teamRoutes.js
+│   │   │   └── testimonialRoutes.js
+│   │   ├── services
+│   │   │   ├── cloudinaryService.js
+│   │   │   └── emailService.js
+│   │   ├── utils
+│   │   │   ├── ApiError.js
+│   │   │   ├── generateToken.js
+│   │   │   └── logger.js
+│   │   └── validators
+│   │       ├── authValidator.js
+│   │       ├── blogValidator.js
+│   │       ├── careerValidator.js
+│   │       ├── contactValidator.js
+│   │       ├── faqValidator.js
+│   │       ├── portfolioValidator.js
+│   │       ├── teamValidator.js
+│   │       └── testimonialValidator.js
+│   ├── .env
+│   ├── .env.example
+│   ├── package-lock.json
+│   ├── package.json
+│   └── server.js
 ├── .gitignore
 ├── LICENSE
+├── package-lock.json
 └── README.md
+```
