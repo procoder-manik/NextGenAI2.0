@@ -124,72 +124,90 @@ The platform includes:
 
 # 📂 Project Structure
 
+# 📂 Project Structure
+
+```text
 NextGenAI/
-
 │
-├── client/
-│
-│── public/
-│
-│── src/
-│
-│ ├── assets/
-│ ├── components/
-│ │
-│ │── cards/
-│ │── common/
-│ │── footer/
-│ │── forms/
-│ │── layout/
-│ │── loaders/
-│ │── navigation/
-│ │── sections/
-│ │── ui/
-│ │
-│ ├── config/
-│ ├── constants/
-│ ├── context/
-│ ├── data/
-│ ├── hooks/
-│ ├── layouts/
-│ ├── pages/
-│ ├── routes/
-│ ├── seo/
-│ ├── services/
-│ ├── store/
-│ ├── styles/
-│ └── utils/
-│
-│── App.jsx
-│── main.jsx
-│── index.css
-│── package.json
-│
-│
-├── server/
-│
-│── src/
-│
-│ ├── config/
-│ ├── controllers/
-│ ├── database/
-│ ├── emails/
-│ ├── middlewares/
-│ ├── models/
-│ ├── routes/
-│ ├── services/
-│ ├── utils/
-│ └── validators/
-│
-│── server.js
-│── package.json
-│── .env
-│── .env.example
+├── client/                         # React Frontend
+│   │
+│   ├── public/
+│   │
+│   ├── src/
+│   │   │
+│   │   ├── assets/                 # Images, icons, static files
+│   │   │
+│   │   ├── components/             # Reusable UI Components
+│   │   │   │
+│   │   │   ├── cards/
+│   │   │   ├── common/
+│   │   │   ├── footer/
+│   │   │   ├── forms/
+│   │   │   ├── layout/
+│   │   │   ├── loaders/
+│   │   │   ├── navigation/
+│   │   │   ├── sections/
+│   │   │   └── ui/
+│   │   │
+│   │   ├── config/                 # Frontend configuration
+│   │   ├── constants/              # Static constants
+│   │   ├── context/                # React Context API
+│   │   ├── data/                   # Static data files
+│   │   ├── hooks/                  # Custom React Hooks
+│   │   ├── layouts/                # Page layouts
+│   │   ├── pages/                  # Application pages
+│   │   ├── routes/                 # React routes
+│   │   ├── seo/                    # SEO configuration
+│   │   ├── services/               # API service functions
+│   │   ├── store/                  # Zustand state management
+│   │   ├── styles/                 # Global styles
+│   │   └── utils/                  # Helper functions
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   ├── index.css
+│   ├── index.html
+│   ├── package.json
+│   └── package-lock.json
 │
 │
-├── docs/
+├── server/                         # Node.js Backend
+│   │
+│   ├── src/
+│   │   │
+│   │   ├── config/                 # Database & app configuration
+│   │   │
+│   │   ├── controllers/            # Request handlers
+│   │   │
+│   │   ├── database/               # Database connection & seed
+│   │   │
+│   │   ├── emails/                 # Email templates & services
+│   │   │
+│   │   ├── middlewares/            # Authentication & validation
+│   │   │
+│   │   ├── models/                 # MongoDB schemas
+│   │   │
+│   │   ├── routes/                 # API routes
+│   │   │
+│   │   ├── services/               # Business logic
+│   │   │
+│   │   ├── utils/                  # Helper utilities
+│   │   │
+│   │   └── validators/             # Request validation
+│   │
+│   ├── API.md                     # API Documentation
+│   ├── DATABASE.md                # Database Documentation
+│   ├── PROJECT_PLAN.md             # Development Plan
+│   ├── server.js                   # Backend Entry Point
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── .env
+│   └── .env.example
 │
-├── README.md
+│
+├── docs/                           # Project Documentation
+│
+├── .gitignore
 ├── LICENSE
-└── .gitignore
-
+└── README.md
