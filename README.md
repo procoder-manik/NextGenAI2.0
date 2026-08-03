@@ -428,3 +428,9 @@ NextGenAI2.0/
 ├── package-lock.json
 └── README.md
 ```
+
+# 📬 Contact
+
+Email: mainkhstu1@gmail.com
+
+Website: https://manikhossain.in/
