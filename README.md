@@ -124,8 +124,6 @@ The platform includes:
 
 # 📂 Project Structure
 
-# 📂 Project Structure
-
 ```text
 NextGenAI/
 │
