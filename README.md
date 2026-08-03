@@ -1,34 +1,31 @@
 # 🚀 NextGenAI - AI & Digital Solutions Platform
 
-{=html}
 <p align="center">
-```
-`<b>`{=html}AI • Web Development • Automation • Digital
-Solutions`</b>`{=html}
-```{=html}
+  <b>AI • Web Development • Automation • Digital Solutions</b>
 </p>
-```
-```{=html}
+
 <p align="center">
-```
-`<a href="https://next-gen-ai-dun.vercel.app/" target="_blank">`{=html}
-`<img src="https://img.shields.io/badge/Vercel-Live%20Demo-black?style=for-the-badge&logo=vercel">`{=html}
-`</a>`{=html}
 
-`<a href="https://nextgenaiproject.netlify.app/" target="_blank">`{=html}
-`<img src="https://img.shields.io/badge/Netlify-Live%20Demo-blue?style=for-the-badge&logo=netlify">`{=html}
-`</a>`{=html}
+<a href="https://next-gen-ai-dun.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Vercel-Live%20Demo-black?style=for-the-badge&logo=vercel" />
+</a>
 
-`<a href="https://nextgenainew.netlify.app/" target="_blank">`{=html}
-`<img src="https://img.shields.io/badge/Netlify-Live%202.0-green?style=for-the-badge&logo=netlify">`{=html}
-`</a>`{=html}
+<a href="https://nextgenaiproject.netlify.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Netlify-Live%20Demo-blue?style=for-the-badge&logo=netlify" />
+</a>
 
-`<a href="https://9x20vp58-5173.asse.devtunnels.ms/" target="_blank">`{=html}
-`<img src="https://img.shields.io/badge/Development-Demo-purple?style=for-the-badge">`{=html}
-`</a>`{=html}
+<a href="https://nextgenainew.netlify.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Netlify-Live%202.0-green?style=for-the-badge&logo=netlify" />
+</a>
 
-```{=html}
+<a href="https://9x20vp58-5173.asse.devtunnels.ms/" target="_blank">
+  <img src="https://img.shields.io/badge/Development-Demo-purple?style=for-the-badge" />
+</a>
+
 </p>
+
+---
+
 
 
 ------------------------------------------------------------------------
