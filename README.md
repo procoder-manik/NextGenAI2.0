@@ -4,6 +4,23 @@
 👉 <a href="https://nextgenaiproject.netlify.app/" target="_blank">Netlify Live Demo</a>  👉 <a href="https://nextgenainew.netlify.app/" target="_blank">Netlify Live 2.0</a> <br>
 👉 <a href="https://9x20vp58-5173.asse.devtunnels.ms/" target="_blank">Development Live Demo</a> <br>
 
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── database/
+│   │   ├── emails/
+│   │   ├── middlewares/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── utils/
+│   │   └── validators/
+│   ├── server.js
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── .env
+│   └── .env.example
+├── docs/
 NextGenAI is a full-stack marketing website for AI and digital services businesses. It includes a public-facing React frontend, a secure Express backend, MongoDB data storage, and an admin dashboard for content management.
 
 ---
@@ -82,23 +99,6 @@ NextGenAI/
 │   ├── package.json
 │   └── package-lock.json
 ├── server/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── database/
-│   │   ├── emails/
-│   │   ├── middlewares/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   ├── utils/
-│   │   └── validators/
-│   ├── server.js
-│   ├── package.json
-│   ├── package-lock.json
-│   ├── .env
-│   └── .env.example
-├── docs/
 │   ├── API.md
 │   ├── DATABASE.md
 │   └── PROJECT_PLAN.md
@@ -513,5 +513,6 @@ If you find this project useful, please consider giving it a ⭐ on GitHub.
 # 🙏 Acknowledgements
 
 Thanks to the open-source community and the creators of React, Node.js, Express, MongoDB, Tailwind CSS, and all other libraries used in this project.
-#   N e x t G e n A I 2 . 0  
+#   N e x t G e n A I 2 . 0 
+ 
  
