@@ -1,132 +1,130 @@
 # 🚀 NextGenAI - AI & Digital Solutions Platform
 
+```{=html}
 <p align="center">
-  <b>AI • Web Development • Automation • Digital Solutions</b>
+```
+`<b>`{=html}AI • Web Development • Automation • Digital
+Solutions`</b>`{=html}
+```{=html}
 </p>
-
+```
+```{=html}
 <p align="center">
+```
+`<a href="https://next-gen-ai-dun.vercel.app/" target="_blank">`{=html}
+`<img src="https://img.shields.io/badge/Vercel-Live%20Demo-black?style=for-the-badge&logo=vercel">`{=html}
+`</a>`{=html}
 
-<a href="https://next-gen-ai-dun.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/Vercel-Live%20Demo-black?style=for-the-badge&logo=vercel">
-</a>
+`<a href="https://nextgenaiproject.netlify.app/" target="_blank">`{=html}
+`<img src="https://img.shields.io/badge/Netlify-Live%20Demo-blue?style=for-the-badge&logo=netlify">`{=html}
+`</a>`{=html}
 
-<a href="https://nextgenaiproject.netlify.app/" target="_blank">
-<img src="https://img.shields.io/badge/Netlify-Live%20Demo-blue?style=for-the-badge&logo=netlify">
-</a>
+`<a href="https://nextgenainew.netlify.app/" target="_blank">`{=html}
+`<img src="https://img.shields.io/badge/Netlify-Live%202.0-green?style=for-the-badge&logo=netlify">`{=html}
+`</a>`{=html}
 
-<a href="https://nextgenainew.netlify.app/" target="_blank">
-<img src="https://img.shields.io/badge/Netlify-Live%202.0-green?style=for-the-badge&logo=netlify">
-</a>
+`<a href="https://9x20vp58-5173.asse.devtunnels.ms/" target="_blank">`{=html}
+`<img src="https://img.shields.io/badge/Development-Demo-purple?style=for-the-badge">`{=html}
+`</a>`{=html}
 
-<a href="https://9x20vp58-5173.asse.devtunnels.ms/" target="_blank">
-<img src="https://img.shields.io/badge/Development-Demo-purple?style=for-the-badge">
-</a>
-
+```{=html}
 </p>
+```
 
-
----
+------------------------------------------------------------------------
 
 # 📌 Project Overview
 
-**NextGenAI** is a full-stack AI & Digital Solutions platform built for modern technology businesses.
+**NextGenAI** is a full-stack AI & Digital Solutions platform built for
+modern technology businesses.
 
 The platform includes:
 
-- Public marketing website
-- Secure React frontend
-- Express.js backend API
-- MongoDB database
-- Authentication system
-- Admin dashboard
-- CMS functionality
+-   Public marketing website
+-   Secure React frontend
+-   Express.js backend API
+-   MongoDB database
+-   Authentication system
+-   Admin dashboard
+-   CMS functionality
 
-
----
+------------------------------------------------------------------------
 
 # ✨ Features
 
-
 ## 🌐 Public Website
 
-✅ Home Page  
-✅ About Section  
-✅ Services Page  
-✅ Blog System  
-✅ Contact Page  
-✅ FAQ Section  
-✅ Privacy Policy  
-✅ Terms & Conditions  
-
+✅ Home Page\
+✅ About Section\
+✅ Services Page\
+✅ Blog System\
+✅ Contact Page\
+✅ FAQ Section\
+✅ Privacy Policy\
+✅ Terms & Conditions
 
 ## 📝 CMS Features
 
-✅ Blog Management  
-✅ Service Management  
-✅ FAQ Management  
-✅ Portfolio Management  
-✅ Team Management  
-✅ Testimonials Management  
-
+✅ Blog Management\
+✅ Service Management\
+✅ FAQ Management\
+✅ Portfolio Management\
+✅ Team Management\
+✅ Testimonials Management
 
 ## 🔐 Admin System
 
-✅ JWT Authentication  
-✅ Protected Routes  
-✅ Secure Dashboard  
-✅ Content Management  
-✅ User Authorization  
-
+✅ JWT Authentication\
+✅ Protected Routes\
+✅ Secure Dashboard\
+✅ Content Management\
+✅ User Authorization
 
 ## ⚡ Additional Features
 
-✅ Cloudinary Upload System  
-✅ Email Notification  
-✅ Contact Form Storage  
-✅ Dark Mode  
-✅ Responsive UI  
-✅ SEO Friendly Structure  
+✅ Cloudinary Upload System\
+✅ Email Notification\
+✅ Contact Form Storage\
+✅ Dark Mode\
+✅ Responsive UI\
+✅ SEO Friendly Structure
 
-
----
+------------------------------------------------------------------------
 
 # 🧱 Tech Stack
 
-
 ## 🎨 Frontend
 
-| Technology | Purpose |
-|---|---|
-| React | UI Framework |
-| Vite | Build Tool |
-| Tailwind CSS | Styling |
-| React Router DOM | Routing |
-| Axios | API Communication |
-| Framer Motion | Animations |
-| Zustand | State Management |
-
+  Technology         Purpose
+  ------------------ -------------------
+  React              UI Framework
+  Vite               Build Tool
+  Tailwind CSS       Styling
+  React Router DOM   Routing
+  Axios              API Communication
+  Framer Motion      Animations
+  Zustand            State Management
 
 ## ⚙ Backend
 
-| Technology | Purpose |
-|---|---|
-| Node.js | Runtime |
-| Express.js | Backend Framework |
-| MongoDB | Database |
-| Mongoose | ODM |
-| JWT | Authentication |
-| bcryptjs | Password Security |
-| Nodemailer | Email Service |
-| Multer | File Upload |
+  Technology   Purpose
+  ------------ -------------------
+  Node.js      Runtime
+  Express.js   Backend Framework
+  MongoDB      Database
+  Mongoose     ODM
+  JWT          Authentication
+  bcryptjs     Password Security
+  Nodemailer   Email Service
+  Multer       File Upload
 
-
----
+------------------------------------------------------------------------
 
 # 📂 Project Structure
 
 # 📂 NextGenAI2.0 Project Structure
 
-```text
+``` text
 NextGenAI2.0/
 ├── .vscode
 │   └── settings.json
@@ -434,3 +432,317 @@ NextGenAI2.0/
 Email: mainkhstu1@gmail.com
 
 Website: https://manikhossain.in/
+
+------------------------------------------------------------------------
+
+# 🚀 Setup
+
+## 1. Clone Repository
+
+``` bash
+git clone https://github.com/yourusername/nextgenai.git
+
+cd nextgenai
+```
+
+------------------------------------------------------------------------
+
+## 2. Install Dependencies
+
+### Backend
+
+``` bash
+cd server
+npm install
+```
+
+### Frontend
+
+``` bash
+cd ../client
+npm install
+```
+
+------------------------------------------------------------------------
+
+# ⚙️ Environment Variables
+
+## Server Environment
+
+Create:
+
+    server/.env
+
+Example:
+
+``` env
+PORT=5000
+
+MONGO_URI=mongodb+srv://your_username:<password>@nextgenai.mongodb.net/nextgenai
+
+JWT_SECRET=your_secret_key
+
+JWT_EXPIRES_IN=7d
+
+CLIENT_URL=http://localhost:5173
+```
+
+## MongoDB Fallback
+
+If MongoDB Atlas SRV lookup fails:
+
+``` env
+MONGO_URI=mongodb://127.0.0.1:27017/nextgenai
+
+MONGO_URI_FALLBACK=mongodb://127.0.0.1:27017/nextgenai
+```
+
+## Client Environment
+
+Create:
+
+    client/.env
+
+Add:
+
+``` env
+VITE_API_URL=http://localhost:5000/api
+```
+
+------------------------------------------------------------------------
+
+# ▶️ Run Locally
+
+## Start Backend
+
+``` bash
+cd server
+
+npm run dev
+```
+
+Backend:
+
+    http://localhost:5000
+
+## Start Frontend
+
+``` bash
+cd client
+
+npm run dev
+```
+
+Frontend:
+
+    http://localhost:5173
+
+------------------------------------------------------------------------
+
+# 🔐 Admin Login
+
+Default seeded account:
+
+    Email:
+    admin@nextgenai.com
+
+    Password:
+    Admin@123
+
+Login:
+
+    http://localhost:5173/login
+
+Dashboard:
+
+    http://localhost:5173/admin/dashboard
+
+------------------------------------------------------------------------
+
+# 🧪 Database Seeding
+
+Run:
+
+``` bash
+cd server
+
+node src/database/seed.js
+```
+
+This creates:
+
+-   Default admin user
+-   Initial database content
+
+------------------------------------------------------------------------
+
+# 🔧 Troubleshooting
+
+## Backend Health Check
+
+Open:
+
+    http://localhost:5000/api/health
+
+## Login Problems
+
+Check:
+
+-   Backend server is running
+-   MongoDB connection is active
+-   Seed script created admin user
+-   Correct `.env` values
+-   MongoDB Atlas IP access
+
+Common errors:
+
+    Invalid email or password
+
+Usually means admin user is missing from database.
+
+    querySrv ECONNREFUSED
+
+Usually means MongoDB SRV DNS lookup failed.
+
+------------------------------------------------------------------------
+
+# 📦 Scripts
+
+## Frontend
+
+``` bash
+npm run dev
+
+npm run build
+```
+
+## Backend
+
+``` bash
+npm run dev
+```
+
+------------------------------------------------------------------------
+
+# 🧩 Architecture Overview
+
+## Frontend
+
+-   Component-driven React architecture
+-   Route-based pages
+-   Protected admin routes
+-   Global theme management
+-   Axios API services
+-   Reusable UI components
+-   Custom hooks
+
+## Backend
+
+-   Express REST API
+-   MVC architecture
+-   MongoDB with Mongoose
+-   JWT Authentication
+-   Validation middleware
+-   Error handling
+-   Cloudinary upload system
+-   Nodemailer email service
+
+------------------------------------------------------------------------
+
+# 🔒 Security Best Practices
+
+✅ JWT Authentication\
+✅ Password Hashing\
+✅ Helmet Security Headers\
+✅ CORS Configuration\
+✅ Rate Limiting\
+✅ MongoDB Injection Protection\
+✅ XSS Prevention\
+✅ Input Validation
+
+------------------------------------------------------------------------
+
+# ⚡ Performance Optimization
+
+✅ Lazy Loading\
+✅ Code Splitting\
+✅ Image Optimization\
+✅ Compression\
+✅ CDN Ready\
+✅ Caching\
+✅ Minified Assets
+
+------------------------------------------------------------------------
+
+# 📱 Responsive Design
+
+Optimized for:
+
+-   Mobile
+-   Tablet
+-   Laptop
+-   Desktop
+-   Large Displays
+
+------------------------------------------------------------------------
+
+# 🌎 Browser Support
+
+-   Chrome
+-   Edge
+-   Firefox
+-   Safari
+-   Opera
+
+------------------------------------------------------------------------
+
+# 🚀 Future Improvements
+
+-   Multi-language Support
+-   Payment Gateway
+-   Live Chat
+-   Appointment Booking
+-   AI Chatbot
+-   Push Notifications
+-   Multi Admin System
+
+------------------------------------------------------------------------
+
+# 👨‍💻 Development Guidelines
+
+Follow:
+
+-   ESLint Rules
+-   Clean Code Practices
+-   Reusable Components
+-   MVC Architecture
+-   Secure Environment Variables
+-   Maintain Folder Structure
+
+------------------------------------------------------------------------
+
+# 📄 License
+
+MIT License
+
+------------------------------------------------------------------------
+
+# 👤 Author
+
+**Manik Hossain**
+
+📧 Email: mainkhstu1@gmail.com
+
+🌐 Website: https://manikhossain.in/
+
+
+
+# ⭐ Support
+
+If you find this project useful, please consider giving it a ⭐ on GitHub.
+
+---
+
+# 🙏 Acknowledgements
+
+Thanks to the open-source community and the creators of React, Node.js, Express, MongoDB, Tailwind CSS, and all other libraries used in this project.
