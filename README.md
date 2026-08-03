@@ -124,3 +124,72 @@ The platform includes:
 
 # 📂 Project Structure
 
+NextGenAI/
+
+│
+├── client/
+│
+│── public/
+│
+│── src/
+│
+│ ├── assets/
+│ ├── components/
+│ │
+│ │── cards/
+│ │── common/
+│ │── footer/
+│ │── forms/
+│ │── layout/
+│ │── loaders/
+│ │── navigation/
+│ │── sections/
+│ │── ui/
+│ │
+│ ├── config/
+│ ├── constants/
+│ ├── context/
+│ ├── data/
+│ ├── hooks/
+│ ├── layouts/
+│ ├── pages/
+│ ├── routes/
+│ ├── seo/
+│ ├── services/
+│ ├── store/
+│ ├── styles/
+│ └── utils/
+│
+│── App.jsx
+│── main.jsx
+│── index.css
+│── package.json
+│
+│
+├── server/
+│
+│── src/
+│
+│ ├── config/
+│ ├── controllers/
+│ ├── database/
+│ ├── emails/
+│ ├── middlewares/
+│ ├── models/
+│ ├── routes/
+│ ├── services/
+│ ├── utils/
+│ └── validators/
+│
+│── server.js
+│── package.json
+│── .env
+│── .env.example
+│
+│
+├── docs/
+│
+├── README.md
+├── LICENSE
+└── .gitignore
+
