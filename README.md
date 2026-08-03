@@ -1,6 +1,6 @@
 # 🚀 NextGenAI - AI & Digital Solutions Platform
 
-```{=html}
+{=html}
 <p align="center">
 ```
 `<b>`{=html}AI • Web Development • Automation • Digital
@@ -29,7 +29,7 @@ Solutions`</b>`{=html}
 
 ```{=html}
 </p>
-```
+
 
 ------------------------------------------------------------------------
 
