@@ -743,3 +743,11 @@ If you find this project useful, please consider giving it a ⭐ on GitHub.
 # 🙏 Acknowledgements
 
 Thanks to the open-source community and the creators of React, Node.js, Express, MongoDB, Tailwind CSS, and all other libraries used in this project.
+
+<p align="center">
+  <img 
+    src="https://i.postimg.cc/hPyVVZ2V/6a03f689-3024-4ef2-82fa-5e990d969d5f.png"
+    alt="NextGenAI Preview"
+    width="90%"
+  />
+</p>
